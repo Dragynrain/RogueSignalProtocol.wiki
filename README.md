@@ -16,7 +16,20 @@ This directory contains the source markdown files for the Rogue Signal Protocol 
 
 Some wiki pages are automatically generated from game JSON files to ensure they stay in sync with game data.
 
-### Running the Generator
+### Automatic Generation (During Builds)
+
+**Wiki pages are automatically regenerated during the build process!**
+
+When you run `build\build.bat alpha` or `build\build.bat release`, the script:
+1. Runs `docs\generate_wiki.py` automatically
+2. Regenerates Enemy-Database.md, Exploit-Database.md, Network-Configuration.md
+3. Continues with the build even if wiki generation fails (with warning)
+
+**This ensures your wiki is always in sync with game data when creating releases.**
+
+### Manual Generation
+
+You can also run the generator manually anytime:
 
 ```bash
 python docs/generate_wiki.py
@@ -27,14 +40,18 @@ This will regenerate:
 - Exploit-Database.md
 - Network-Configuration.md
 
-### When to Regenerate
+### When to Manually Regenerate
 
-Run the generator whenever you update:
-- game_content.json (enemies, exploits, networks)
-- Enemy or exploit balance values
-- Network configurations
+Run the generator manually when:
+- Testing wiki changes without building
+- Updating wiki during development
+- Verifying wiki content before committing
 
-Manual pages (Home, Gameplay-Mechanics, Keybindings, Development) should be edited directly.
+**Note:** If you're building a release, you don't need to manually regenerate - it happens automatically!
+
+### What Gets Generated
+
+Manual pages (Home, Gameplay-Mechanics, Keybindings, Development) should be edited directly and are NOT regenerated.
 
 ## Publishing to GitHub Wiki
 
