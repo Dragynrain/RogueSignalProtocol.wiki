@@ -10,14 +10,26 @@ Rogue Signal Protocol is a coffee break stealth-focused cyberspace roguelike whe
 
 ## Quick Links
 
-### For Players
+### 🎮 Getting Started
 - **[Gameplay Mechanics](Gameplay-Mechanics)** - Core systems, rules, and mechanics
-- **[Enemy Database](Enemy-Database)** - All enemy types, stats, and behaviors
-- **[Exploit Database](Exploit-Database)** - Complete list of exploits and abilities
-- **[Network Configuration](Network-Configuration)** - Level progression and difficulty
-- **[Keybindings](Keybindings)** - Complete control reference
+- **[Keybindings](Keybindings)** - Complete keyboard and mouse control reference
+- **[UI and HUD Guide](UI-and-HUD-Guide)** - Understanding the interface and status displays
+- **[Look and Inspection System](Look-and-Inspection-System)** - How to examine entities and terrain
 
-### For Developers
+### ⚔️ Combat & Abilities
+- **[Exploit Database](Exploit-Database)** - Complete list of exploits and abilities
+- **[Enemy Database](Enemy-Database)** - All enemy types, stats, and behaviors
+- **[Status Effects Reference](Status-Effects-Reference)** - All buffs, debuffs, and temporary conditions
+
+### 📦 Items & Progression
+- **[Code Hacks System](Code-Hacks-System)** - Randomized beneficial pickups explained
+- **[Network Configuration](Network-Configuration)** - Level progression and difficulty
+- **[Achievement Guide](Achievement-Guide)** - All 26 achievements and how to unlock them
+
+### ⚙️ Configuration
+- **[Settings and Configuration](Settings-and-Configuration)** - All settings and customization options
+
+### 🔧 For Developers
 - **[Development Guide](Development)** - Contributing, building, and modding
 
 ## Key Features
