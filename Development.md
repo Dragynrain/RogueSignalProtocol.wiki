@@ -84,12 +84,12 @@ See `.claude/BUILD_REFERENCE.md` for complete build documentation.
 
 ### Key Modules
 - **RogueSignalProtocol.py** - Main entry point
-- **game_engine.py** - Core game loop and state management
-- **game_map.py** - Map generation and terrain
-- **game_entities.py** - Player, enemies, items
-- **game_input.py** - Input handling and controls
-- **game_rendering.py** - Rendering system
-- **game_ai.py** - Enemy AI and behaviors
+- **src/rsp/core/engine.py** - Core game loop and state management
+- **src/rsp/level/map.py** - Map generation and terrain
+- **src/rsp/entities/** - Player, enemies, items
+- **src/rsp/input/** - Input handling and controls
+- **src/rsp/rendering/** - Rendering system
+- **src/rsp/entities/enemies.py** - Enemy AI and behaviors
 
 ### Configuration Files
 All game data is loaded from JSON:
@@ -109,7 +109,7 @@ All game data is loaded from JSON:
 
 The game uses three distinct coordinate systems:
 1. **Console chars** (80x50) - Text/UI
-2. **Game viewport** (27x21) - In-game tiles
+2. **Game viewport** (55x44 glyph / ~27x21 graphics) - In-game tiles
 3. **SDL pixels** - Sprite rendering
 
 See `.claude/TCOD_GUIDE.md` and `.claude/RENDERING_ARCHITECTURE.md` for details.
@@ -190,7 +190,7 @@ Modify:
 - Keep commits focused and atomic
 
 ### Communication
-- **Discord:** https://discord.gg/aUZgmrpU
+- **Discord:** https://discord.gg/5fykUtECqz
 - **GitHub Issues:** https://github.com/Dragynrain/RogueSignalProtocol/issues
 - **Email:** roguesignalprotocol@gmail.com
 

@@ -6,11 +6,20 @@ Welcome to the Rogue Signal Protocol wiki! This is your comprehensive guide to g
 
 Rogue Signal Protocol is a coffee break stealth-focused cyberspace roguelike where you exfiltrate from corporate networks as a digital ghost. Complete runs in 10-15 minutes as you navigate procedurally generated levels, avoid sophisticated AI security systems, and discover the dark secrets hidden in the corporate data vaults.
 
-**Current Version:** 0.8.0 Alpha
+**Current Version:** 1.0.0
+
+## Screenshots
+
+![Title screen - cyberspace stealth exfiltration](https://raw.githubusercontent.com/Dragynrain/RogueSignalProtocol/main/docs/images/screenshots/title-screen.png)
+
+![Tactical gameplay with enemy movement prediction](https://raw.githubusercontent.com/Dragynrain/RogueSignalProtocol/main/docs/images/screenshots/gameplay-graphics.png)
+
+More in the **[Screenshots](Screenshots)** gallery.
 
 ## Quick Links
 
 ### 🎮 Getting Started
+- **[Screenshots](Screenshots)** - See the game in action
 - **[Gameplay Mechanics](Gameplay-Mechanics)** - Core systems, rules, and mechanics
 - **[Keybindings](Keybindings)** - Complete keyboard and mouse control reference
 - **[UI and HUD Guide](UI-and-HUD-Guide)** - Understanding the interface and status displays
@@ -24,7 +33,8 @@ Rogue Signal Protocol is a coffee break stealth-focused cyberspace roguelike whe
 ### 📦 Items & Progression
 - **[Code Hacks System](Code-Hacks-System)** - Randomized beneficial pickups explained
 - **[Network Configuration](Network-Configuration)** - Level progression and difficulty
-- **[Achievement Guide](Achievement-Guide)** - All 26 achievements and how to unlock them
+- **[Ascension System](Ascension-System)** - Post-game difficulty scaling (20 levels)
+- **[Achievement Guide](Achievement-Guide)** - All 37 achievements and how to unlock them
 
 ### ⚙️ Configuration
 - **[Settings and Configuration](Settings-and-Configuration)** - All settings and customization options
@@ -48,7 +58,7 @@ Rogue Signal Protocol is a coffee break stealth-focused cyberspace roguelike whe
 
 ## Community Links
 
-- **Discord:** https://discord.gg/aUZgmrpU
+- **Discord:** https://discord.gg/5fykUtECqz
 - **Itch.io:** https://dragynrain.itch.io/rogue-signal-protocol
 - **GitHub:** https://github.com/Dragynrain/RogueSignalProtocol/
 - **Email:** roguesignalprotocol@gmail.com
